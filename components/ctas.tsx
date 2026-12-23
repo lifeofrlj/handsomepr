@@ -23,6 +23,16 @@ export function VslApplyCta({ label = "Apply Now" }: { label?: string }) {
   );
 }
 
+/** Scrolls to the application under the VSL. Used on the ad landing page. */
+export function ScrollCta({ label = "Start your transformation" }: { label?: string }) {
+  return (
+    <a className="hp-cta-apply" href="#apply-form">
+      {label}
+      <ArrowRight aria-hidden size={18} weight="bold" />
+    </a>
+  );
+}
+
 export function PlaybookCta({ label = "Get the free playbook" }: { label?: string }) {
   return (
     <a className="hp-cta-playbook" href="/playbook">

@@ -3,6 +3,8 @@
 import { useCallback, useRef } from "react";
 import type { MouseEvent, ReactNode } from "react";
 
+import { trackLead } from "./tracking";
+
 type Props = {
   formId: string;
   href: string;
@@ -20,7 +22,7 @@ export function TypeformButton({ formId, href, className, children }: Props) {
       try {
         if (!popup.current) {
           const { createPopup } = await import("@typeform/embed");
-          popup.current = createPopup(formId, { size: 100, autoClose: 3000 });
+          popup.current = createPopup(formId, { size: 100, autoClose: 3000, onSubmit: () => trackLead(formId) });
         }
         popup.current.open();
       } catch {

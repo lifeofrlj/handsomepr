@@ -3,9 +3,10 @@ import type { Metadata } from "next";
 import { Footer } from "@/components/footer";
 import { LogoBar } from "@/components/nav";
 import {
-  Brotherhood,
-  Closing,
   CnnFeature,
+  FounderNote,
+  LandingClosing,
+  NotForEveryone,
   Results,
   Testimonials,
   VslHero,
@@ -23,11 +24,12 @@ export default function VslPage() {
       <LogoBar />
       <main>
         <VslHero />
-        <Results />
-        <Brotherhood />
-        <Testimonials />
+        <Results landing />
+        <NotForEveryone />
+        <Testimonials landing />
+        <FounderNote />
         <CnnFeature />
-        <Closing />
+        <LandingClosing />
       </main>
       <Footer landing />
     </>

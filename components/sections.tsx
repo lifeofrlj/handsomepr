@@ -3,7 +3,8 @@ import { CheckCircle } from "@phosphor-icons/react/dist/ssr";
 import { results, site, testimonials, timeline, videoTestimonials } from "@/lib/site";
 
 import { CnnVideo } from "./cnn";
-import { ApplyCta, TextMe, VslApplyCta } from "./ctas";
+import { ApplyCta, ScrollCta, TextMe, VslApplyCta } from "./ctas";
+import { TypeformInline } from "./typeform-inline";
 import { VslPlayer } from "./vsl-player";
 
 export function Hero() {
@@ -34,24 +35,40 @@ export function VslHero() {
   return (
     <section className="hp-hero hp-hero--vsl" id="top">
       <div className="hp-hero__inner">
+        <div className="hp-proofbar">
+          <span className="hp-proofbar__faces" aria-hidden="true">
+            {["justin", "merritt", "tony", "alex"].map((n) => (
+              <img alt="" key={n} src={`/assets/results/${n}.webp`} />
+            ))}
+          </span>
+          <span className="hp-proofbar__text">
+            <span className="hp-proofbar__stars" aria-label="Five stars">★★★★★</span>
+            <b>250+ men coached</b> · As seen on CNN
+          </span>
+        </div>
+        <p className="hp-spots"><i aria-hidden="true" /> Limited spots available</p>
         <h1>
           Men <span className="hp-nowrap">21‑50yrs</span> old gain <mark className="hl"><span className="hp-nowrap">15‑25lbs</span> of lean muscle</mark> & achieve{" "}
           <mark className="hl">12% body fat</mark> <em className="hp-accent">guaranteed</em> within 6 months
         </h1>
+        <p className="hp-hero__sub">
+          Build a badass physique without living in the gym, guessing on your diet, or sacrificing your health.
+        </p>
+        <div className="hp-actions hp-actions--hero">
+          <ScrollCta label="Apply Now" />
+        </div>
         <p className="hp-hero__eyebrow hp-hero__eyebrow--below">Watch this before you apply</p>
         <VslPlayer title="Handsome PR coaching" vertical={site.vslVertical} videoId={site.vslVideoId} />
         <div className="hp-vslform" id="apply-form">
           <h2>Check eligibility in 60 seconds</h2>
-          <div className="hp-embed hp-embed--vsl">
-            <iframe allow="camera; microphone; autoplay; encrypted-media" src={site.applyEmbed} title="Check your eligibility" />
-          </div>
+          <TypeformInline className="hp-embed hp-embed--vsl" formId={site.applyFormId} title="Check your eligibility" />
         </div>
       </div>
     </section>
   );
 }
 
-export function Results() {
+export function Results({ landing = false }: { landing?: boolean }) {
   return (
     <section className="hp-section" id="results">
       <div className="hp-wrap">
@@ -86,9 +103,7 @@ export function Results() {
             </figure>
           ))}
         </div>
-        <div className="hp-actions">
-          <ApplyCta />
-        </div>
+        <div className="hp-actions">{landing ? <ScrollCta /> : <ApplyCta />}</div>
       </div>
     </section>
   );
@@ -213,7 +228,7 @@ export function Brotherhood() {
   );
 }
 
-export function Testimonials() {
+export function Testimonials({ landing = false }: { landing?: boolean }) {
   return (
     <section className="hp-section" id="testimonials">
       <div className="hp-wrap">
@@ -252,6 +267,11 @@ export function Testimonials() {
             </li>
           ))}
         </ul>
+        {landing && (
+          <div className="hp-actions">
+            <ScrollCta />
+          </div>
+        )}
       </div>
     </section>
   );
@@ -358,11 +378,91 @@ export function Closing() {
           application below. It only takes a few minutes, and if it's a good fit you'll{" "}
           <mark className="hl">book a call with me directly</mark> to discuss getting started.
         </p>
-        <div className="hp-embed">
-          <iframe allow="camera; microphone; autoplay; encrypted-media" loading="lazy" src={site.applyEmbed} title="Coaching application" />
-        </div>
+        <TypeformInline formId={site.applyFormId} title="Coaching application" />
         <div className="hp-actions">
           <ApplyCta label="Open the application" />
+          <TextMe />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Exclusivity block for the ad landing page. */
+export function NotForEveryone() {
+  return (
+    <section className="hp-section hp-exclusive">
+      <div className="hp-wrap hp-exclusive__wrap">
+        <div className="hp-exclusive__photo">
+          <img alt="Ryan Johnson, founder of Team Handsome PR" loading="lazy" src="/assets/ryan-hero.png" />
+        </div>
+        <div>
+          <h2 className="hp-h2">
+            Not for everyone.
+            <br />
+            <em className="hp-accent">By design.</em>
+          </h2>
+          <p className="hp-lede">
+            Team Handsome PR is an <mark className="hl">exclusive 1 on 1 coaching program</mark> for men who are done
+            guessing and ready to build a body and an identity they're proud of. I keep my roster small on purpose, so
+            every client gets me, not an assistant.
+          </p>
+          <div className="hp-actions hp-actions--left">
+            <ScrollCta />
+          </div>
+          <p className="hp-fine">
+            <b>Spots are limited.</b> Entry is by application only.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Short founder note signed by Ryan. */
+export function FounderNote() {
+  return (
+    <section className="hp-section hp-founder">
+      <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" />
+      <div className="hp-wrap hp-founder__wrap">
+        <p className="hp-kicker">A note from Ryan</p>
+        <p>I was 110 lbs, skinny and stuck. I spent years training hard and guessing before I ever had a real plan.</p>
+        <p>
+          <b>You don't need more motivation. You need structure,</b> accountability and someone in your corner who has
+          already done it.
+        </p>
+        <p>
+          I built Handsome PR for the man who already puts in the effort and is ready to finally see it in the mirror,
+          without gambling with his health to get there.
+        </p>
+        <p>
+          <b>You only change as much as your standards allow.</b> If you're ready to raise yours, I'll see you on the
+          call.
+        </p>
+        <div className="hp-founder__sign">
+          <span className="hp-founder__sig">Ryan Johnson</span>
+          <span className="hp-founder__role">Founder &amp; Coach</span>
+        </div>
+        <div className="hp-actions">
+          <ScrollCta />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Final call to action for the ad landing page. */
+export function LandingClosing() {
+  return (
+    <section className="hp-section hp-closing">
+      <div className="hp-wrap hp-landing-close">
+        <h2 className="hp-h2">Ready to stop guessing?</h2>
+        <p className="hp-lede">
+          Tired of starting over and ready to see if 1 on 1 coaching is the right fit for your life? Apply in 60 seconds
+          and, if it's a fit, book a call with me directly.
+        </p>
+        <div className="hp-actions">
+          <ScrollCta />
           <TextMe />
         </div>
       </div>

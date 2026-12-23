@@ -2,9 +2,11 @@ import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 
+import { Tracking } from "@/components/tracking";
 import { site } from "@/lib/site";
 
 import "@typeform/embed/build/css/popup.css";
+import "@typeform/embed/build/css/widget.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -34,6 +36,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="hp">
         {children}
         <Analytics />
+        <Tracking />
       </body>
     </html>
   );

@@ -40,8 +40,11 @@ export default function PrivacyPage() {
             <b>Messages.</b> If you text or email us, we keep those conversations so we can reply and support you.
           </li>
           <li>
-            <b>Usage data.</b> We use privacy friendly website analytics that count page views and visits without using
-            cookies or identifying you personally. We may also measure which ads or links brought you to the site.
+            <b>Usage data.</b> We use website analytics to understand how visitors use the site. This includes the Meta
+            Pixel, which tells Meta when someone visits a page or submits an application so we can measure and improve
+            our ads, and Microsoft Clarity, which records how visitors scroll and click so we can improve the site.
+            These tools may use cookies and collect information such as your device, browser and pages viewed. You can
+            limit ad tracking in your Facebook ad settings and your browser settings.
           </li>
         </ul>
 

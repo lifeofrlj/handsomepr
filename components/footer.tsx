@@ -10,7 +10,9 @@ export function Footer({ minimal = false, landing = false }: { minimal?: boolean
         <Wordmark link={!landing} />
         {(minimal || landing) && (
           <div className="hp-footer__links">
+            <a href="/terms">Terms</a>
             <a href="/privacy">Privacy Policy</a>
+            <a href="/disclaimer">Disclaimer</a>
           </div>
         )}
         {!minimal && !landing && (
@@ -23,7 +25,9 @@ export function Footer({ minimal = false, landing = false }: { minimal?: boolean
             Instagram
           </a>
           <a href={site.smsHref}>Text {site.phoneDisplay}</a>
+          <a href="/terms">Terms</a>
           <a href="/privacy">Privacy Policy</a>
+          <a href="/disclaimer">Disclaimer</a>
         </div>
         )}
       </div>

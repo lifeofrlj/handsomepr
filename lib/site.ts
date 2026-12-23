@@ -21,6 +21,10 @@ export const site = {
   cheatSheetHref: "https://handsomepr.typeform.com/to/fvHMNZrQ",
   cnnVideoId: "fQHzYlLBPcM",
   vslVideoId: "2QGag7a01YU",
+  /** Meta Pixel ID from Events Manager. Leave empty to turn the pixel off. */
+  metaPixelId: "1210496911664866",
+  /** Microsoft Clarity project ID. Leave empty to turn Clarity off. */
+  clarityId: "",
   vslVertical: false,
   magnetName: "The Handsome Enhancement Playbook",
   bookedVideo1: "aBp5xM_JX3s",
@@ -31,7 +35,7 @@ export const site = {
 /** Client result photos, shown 2 wide. Add more entries as photos come in. */
 export const results = [
   { src: "/assets/results/justin.webp", name: "Justin", note: "Natural, OCB medalist" },
-  { src: "/assets/results/merritt.webp", name: "Merritt", note: "Full rebuild" },
+  { src: "/assets/results/merritt.webp", name: "Merritt", note: "+57 lbs in 24 weeks. 2 shows, 2 wins" },
   { src: "/assets/results/alex.webp", name: "Alex", note: "Soft to stage ready" },
   { src: "/assets/results/tyler.webp", name: "Tyler", note: "Fat loss, recomp" },
   { src: "/assets/results/npc.webp", name: "Client", note: "First NPC show" },
@@ -40,7 +44,7 @@ export const results = [
   { src: "/assets/results/flex.webp", name: "Client", note: "Lean and conditioned" },
   { src: "/assets/results/young1.webp", name: "Client", note: "Lean muscle gain" },
   { src: "/assets/results/young2.webp", name: "Client", note: "Fat loss, recomp" },
-  { src: "/assets/results/tony.webp", name: "Tony", note: "Almost there, Coach" },
+  { src: "/assets/results/tony.webp", name: "Tony", note: "170 to 200 lbs lean in 6 months" },
   { src: "/assets/results/stage.webp", name: "Stage day", note: "Medal on stage" },
   { src: "/assets/results/lean1.webp", name: "Client", note: "Leaned out, face and waist" },
   { src: "/assets/results/flex2.webp", name: "Client", note: "Fuller, harder look" },
