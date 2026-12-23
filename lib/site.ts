@@ -24,7 +24,7 @@ export const site = {
   /** Meta Pixel ID from Events Manager. Leave empty to turn the pixel off. */
   metaPixelId: "1210496911664866",
   /** Microsoft Clarity project ID. Leave empty to turn Clarity off. */
-  clarityId: "",
+  clarityId: "zxqjkhea2r",
   vslVertical: false,
   magnetName: "The Handsome Enhancement Playbook",
   bookedVideo1: "aBp5xM_JX3s",
