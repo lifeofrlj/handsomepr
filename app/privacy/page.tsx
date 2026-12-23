@@ -121,6 +121,8 @@ export default function PrivacyPage() {
         <p>
           {site.company}
           <br />
+          Email: <a href="mailto:business@handsomepr.com">business@handsomepr.com</a>
+          <br />
           Text or call: <a href={site.smsHref}>{site.phoneDisplay}</a>
         </p>
       </main>
