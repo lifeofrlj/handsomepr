@@ -36,8 +36,10 @@ export const site = {
 export const results = [
   { src: "/assets/results/justin.webp", name: "Justin", note: "35 lbs lost in 6 months" },
   { src: "/assets/results/merritt.webp", name: "Merritt", note: "50+ lbs gained and 12% body fat achieved in 1 year" },
+  { src: "/assets/results/ivan.webp", name: "Ivan", note: "35 lbs lost and 12 lbs of muscle gained within 6 months" },
   { src: "/assets/results/alex.webp", name: "Alex", note: "Stage ready within 90 days" },
   { src: "/assets/results/tyler.webp", name: "Tyler", note: "50+ lbs lost in 5 months while working 12 hour days" },
+  { src: "/assets/results/evan.webp", name: "Evan", note: "21 lbs down within 8 weeks" },
   { src: "/assets/results/npc.webp", name: "Marcelo", note: "35+ lbs lost in 6 months" },
   { src: "/assets/results/bruce.webp", name: "Johnny", note: "100+ lbs lost in 2 years" },
   { src: "/assets/results/back.webp", name: "Justin", note: "90 lbs lost in 1 year" },
