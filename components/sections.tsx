@@ -453,7 +453,7 @@ export function LandingClosing() {
       <div className="hp-wrap hp-landing-close">
         <h2 className="hp-h2">Ready to stop guessing?</h2>
         <p className="hp-lede">
-          Tired of starting over and ready to see if 1 on 1 coaching is the right fit for your life? Apply in 60 seconds
+          Tired of being consistent but not getting the results you could be getting? Apply in 60 seconds
           and, if it's a fit, book a call with me directly.
         </p>
         <div className="hp-actions">
