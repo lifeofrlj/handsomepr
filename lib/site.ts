@@ -229,3 +229,17 @@ export const testimonialPageVideos = [
     bullets: [],
   },
 ];
+
+/** Screenshots of real client text messages, shown on /testimonials. */
+export const textReceipts = [
+  { src: "/assets/texts/t03.webp", width: 720, height: 732 },
+  { src: "/assets/texts/t01.webp", width: 475, height: 775 },
+  { src: "/assets/texts/t09.webp", width: 720, height: 571 },
+  { src: "/assets/texts/t05.webp", width: 720, height: 427 },
+  { src: "/assets/texts/t08.webp", width: 720, height: 1265 },
+  { src: "/assets/texts/t06.webp", width: 720, height: 430 },
+  { src: "/assets/texts/t04.webp", width: 720, height: 714 },
+  { src: "/assets/texts/t02.webp", width: 360, height: 750 },
+  { src: "/assets/texts/t10.webp", width: 720, height: 431 },
+  { src: "/assets/texts/t07.webp", width: 720, height: 347 },
+];

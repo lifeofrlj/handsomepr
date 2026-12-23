@@ -2672,3 +2672,31 @@ html {
   text-align: left;
   text-transform: none;
 }
+
+/* Client text message wall */
+.hp-texts {
+  columns: 3 18rem;
+  column-gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.hp-texts figure {
+  break-inside: avoid;
+  margin: 0 0 1.25rem;
+  padding: 0.6rem;
+  border: 1px solid var(--hp-line);
+  border-radius: 18px;
+  background: #000;
+  box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(58, 99, 232, 0.08);
+}
+
+.hp-texts img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.hp-texts-section .hp-lede {
+  margin-inline: auto;
+}

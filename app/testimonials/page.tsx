@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Footer } from "@/components/footer";
 import { Wordmark } from "@/components/nav";
 import { VimeoShort } from "@/components/vimeo-short";
-import { results, testimonialPageVideos } from "@/lib/site";
+import { results, testimonialPageVideos, textReceipts } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Client Testimonials",
@@ -50,6 +50,28 @@ export default function TestimonialsPage() {
                     </ul>
                     )}
                   </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="hp-section hp-texts-section" id="texts">
+          <div className="hp-wrap">
+            <p className="hp-kicker">Straight from my texts</p>
+            <h2 className="hp-h2">Here's what clients are saying.</h2>
+            <p className="hp-lede">Real messages from real clients. No scripts, no edits, just the receipts.</p>
+            <div className="hp-texts">
+              {textReceipts.map((t) => (
+                <figure key={t.src}>
+                  <img
+                    alt="Text message from a Team Handsome PR client"
+                    decoding="async"
+                    height={t.height}
+                    loading="lazy"
+                    src={t.src}
+                    width={t.width}
+                  />
                 </figure>
               ))}
             </div>
