@@ -31,10 +31,6 @@ export function Footer({ minimal = false, landing = false }: { minimal?: boolean
         </div>
         )}
       </div>
-      <p>
-        {site.company} provides coaching and education only, not medical advice, diagnosis or treatment. Work with a
-        licensed physician before starting or changing any hormone, peptide or medication. Results vary by person.
-      </p>
       <span>© 2026 {site.company}. Faith. Discipline. Transformation.</span>
     </footer>
   );

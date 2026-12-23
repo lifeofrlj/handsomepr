@@ -9,6 +9,7 @@ import {
   NotForEveryone,
   Results,
   Testimonials,
+  TextWall,
   VslHero,
 } from "@/components/sections";
 
@@ -26,7 +27,8 @@ export default function VslPage() {
         <VslHero />
         <Results landing />
         <NotForEveryone />
-        <Testimonials landing />
+        <Testimonials />
+        <TextWall landing />
         <FounderNote />
         <CnnFeature />
         <LandingClosing />

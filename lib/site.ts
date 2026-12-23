@@ -61,6 +61,14 @@ export const results = [
 /** Video testimonials (YouTube Shorts IDs). */
 export const videoTestimonials = [
   {
+    id: "rulClyANaJ4",
+    headline: "From heartbroken to back to back champion",
+    name: "Merritt",
+    description:
+      "Stuck at 190 lbs and soft after the worst year of his life. He dieted to 163 lbs and won his first show, then built up to 220 lbs in 24 weeks and won again.",
+    bullets: ["2 shows, 2 first place finishes", "+57 lbs in a 24 week build", "Turned pain into direction"],
+  },
+  {
     id: "7HzdL88zkM0",
     headline: "From average to on stage in 6 months",
     name: "Justin",
@@ -88,7 +96,7 @@ export const videoTestimonials = [
     id: "O1jMYcKpK3k",
     headline: "Plateaued for years, then 25 lbs in 6 months",
     name: "Tony",
-    description: "Gained 25 lbs in 6 months after plateauing for years.",
+    description: "Gained 25 lbs in 4 months after plateauing for years.",
     bullets: [
       "Got his health and training dialed in",
       "Got his lifestyle together after a rough period, with the support of the coaching and community",
@@ -231,7 +239,7 @@ export const testimonialPageVideos = [
 ];
 
 /** Screenshots of real client text messages, shown on /testimonials. */
-export const textReceipts = [
+export const textReceipts: { src: string; width: number; height: number; adSafe?: boolean }[] = [
   { src: "/assets/texts/t03.webp", width: 720, height: 732 },
   { src: "/assets/texts/t01.webp", width: 475, height: 775 },
   { src: "/assets/texts/t09.webp", width: 720, height: 571 },
@@ -239,7 +247,7 @@ export const textReceipts = [
   { src: "/assets/texts/t08.webp", width: 720, height: 1265 },
   { src: "/assets/texts/t06.webp", width: 720, height: 430 },
   { src: "/assets/texts/t04.webp", width: 720, height: 714 },
-  { src: "/assets/texts/t02.webp", width: 360, height: 750 },
+  { src: "/assets/texts/t02.webp", width: 360, height: 750, adSafe: false },
   { src: "/assets/texts/t10.webp", width: 720, height: 431 },
   { src: "/assets/texts/t07.webp", width: 720, height: 347 },
 ];

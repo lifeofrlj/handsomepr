@@ -1,6 +1,6 @@
 import { CheckCircle } from "@phosphor-icons/react/dist/ssr";
 
-import { results, site, testimonials, timeline, videoTestimonials } from "@/lib/site";
+import { results, site, testimonials, textReceipts, timeline, videoTestimonials } from "@/lib/site";
 
 import { CnnVideo } from "./cnn";
 import { ApplyCta, ScrollCta, TextMe, VslApplyCta } from "./ctas";
@@ -228,7 +228,7 @@ export function Brotherhood() {
   );
 }
 
-export function Testimonials({ landing = false }: { landing?: boolean }) {
+export function Testimonials() {
   return (
     <section className="hp-section" id="testimonials">
       <div className="hp-wrap">
@@ -267,11 +267,6 @@ export function Testimonials({ landing = false }: { landing?: boolean }) {
             </li>
           ))}
         </ul>
-        {landing && (
-          <div className="hp-actions">
-            <ScrollCta />
-          </div>
-        )}
       </div>
     </section>
   );
@@ -428,7 +423,7 @@ export function FounderNote() {
         <p className="hp-kicker">A note from Ryan</p>
         <p>I was 110 lbs, skinny and stuck. I spent years training hard and guessing before I ever had a real plan.</p>
         <p>
-          <b>You don't need more motivation. You need structure,</b> accountability and someone in your corner who has
+          <b>You don't need a compound. You need structure,</b> accountability and someone in your corner who has
           already done it.
         </p>
         <p>
@@ -465,6 +460,39 @@ export function LandingClosing() {
           <ScrollCta />
           <TextMe />
         </div>
+      </div>
+    </section>
+  );
+}
+
+/** Wall of real client text messages. On the ad landing page, cards marked adSafe: false are left out. */
+export function TextWall({ landing = false }: { landing?: boolean }) {
+  const items = landing ? textReceipts.filter((t) => t.adSafe !== false) : textReceipts;
+  return (
+    <section className="hp-section hp-texts-section" id="texts">
+      <div className="hp-wrap">
+        <p className="hp-kicker">Straight from my texts</p>
+        <h2 className="hp-h2">Here's what clients are saying.</h2>
+        <p className="hp-lede">Real messages from real clients. No scripts, no edits, just the receipts.</p>
+        <div className="hp-texts">
+          {items.map((t) => (
+            <figure key={t.src}>
+              <img
+                alt="Text message from a Team Handsome PR client"
+                decoding="async"
+                height={t.height}
+                loading="lazy"
+                src={t.src}
+                width={t.width}
+              />
+            </figure>
+          ))}
+        </div>
+        {landing && (
+          <div className="hp-actions">
+            <ScrollCta />
+          </div>
+        )}
       </div>
     </section>
   );
