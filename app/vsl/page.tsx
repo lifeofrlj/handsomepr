@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { Footer } from "@/components/footer";
-import { Nav } from "@/components/nav";
+import { LogoBar } from "@/components/nav";
 import {
   Brotherhood,
   Closing,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function VslPage() {
   return (
     <>
-      <Nav />
+      <LogoBar />
       <main>
         <VslHero />
         <Results />
@@ -31,7 +31,7 @@ export default function VslPage() {
         <CnnFeature />
         <Closing />
       </main>
-      <Footer />
+      <Footer landing />
     </>
   );
 }

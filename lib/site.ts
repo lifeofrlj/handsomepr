@@ -84,7 +84,7 @@ export const videoTestimonials = [
     name: "Tony",
     description: "Gained 25 lbs in 6 months after plateauing for years.",
     bullets: [
-      "Learned how to run his first cycle",
+      "Got his health and training dialed in",
       "Got his lifestyle together after a rough period, with the support of the coaching and community",
       "Stepped outside his comfort zone and started his own business",
     ],
@@ -196,7 +196,7 @@ export const testimonialPageVideos = [
       "He came in during a tough stretch, mentally and physically. Ryan helped him connect the dots between the two and built a plan tailored to his goals.",
     quote: "The absolute best decision I've ever made in my life.",
     bullets: [
-      "Learned how to run his first cycle the right way",
+      "Got his health and training dialed in",
       "Got his lifestyle back together with the coaching and community",
       "Started his own business",
     ],

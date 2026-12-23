@@ -67,7 +67,7 @@ export function Results() {
             <span>Custom programming</span>
           </li>
           <li>
-            <span className="hp-stats__only">Tailored enhanced protocols</span>
+            <span className="hp-stats__only">Tailored protocols</span>
           </li>
           <li>
             <span className="hp-stats__only">Direct no b.s communication & guidance</span>
@@ -131,10 +131,10 @@ const pillars = [
     "It's not just how, it's also who. Direct communication with Ryan for no b.s feedback and guidance. Check ins aren't short one liners, they're 5 to 10 minute voice notes.",
   ],
   ["Accountability", "If you don't check in on time, I will check in on you."],
-  ["Enhancement Guidance", "Custom protocols, advice and bloodwork analysis focused on results without sacrificing your health."],
+  ["Health & Bloodwork Guidance", "Bloodwork analysis and health protocols focused on results without sacrificing your health."],
   [
     "Education",
-    "Access to 50+ hours of education on everything from personal development to PEDs to my own personal cycles.",
+    "50+ hours of education on everything from personal development to training, nutrition and health.",
   ],
 ] as const;
 
@@ -156,12 +156,8 @@ export function Method() {
           <div className="hp-classroom__copy">
             <p className="hp-kicker">Inside the education platform</p>
             <h3>12 modules. 50+ hours. Everything I know.</h3>
-            <p>
-              Training, nutrition, discipline, relationships, PEDs, peptides, bloodwork, blast and cruise versus PCT,
-              and a breakdown of my own cycles. All of it inside the Handsome PR classroom from day one.
-            </p>
             <ul className="hp-classroom__tags">
-              {["Start Here", "Bad*ss Blueprint", "Relationships", "Nutrition", "Training", "Discipline Systems", "Everything PEDs", "Peptides", "Health", "Bloodwork", "B&C vs PCT", "My Cycles"].map((t) => (
+              {["Start Here", "Bad*ss Blueprint", "Relationships", "Nutrition", "Training", "Discipline Systems", "Health", "Bloodwork"].map((t) => (
                 <li key={t}>{t}</li>
               ))}
             </ul>
@@ -187,7 +183,7 @@ const perks = [
   "Community group chat",
   "Weekly community live group calls",
   "Connect with other like minded men",
-  "Sourcing access",
+  "Trusted connections",
 ];
 
 export function Brotherhood() {
@@ -268,10 +264,6 @@ export function CnnFeature() {
         <CnnVideo />
         <div>
           <h2 className="hp-h2">As featured by CNN.</h2>
-          <p className="hp-lede">
-            CNN's Isobel Yeung investigated why testosterone use is booming among men, and my coaching was part of the
-            story. Watch it before you decide who to trust with your health.
-          </p>
         </div>
       </div>
     </section>

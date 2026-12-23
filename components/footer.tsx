@@ -3,12 +3,17 @@ import { site } from "@/lib/site";
 import { Wordmark } from "./nav";
 import { TypeformButton } from "./typeform-button";
 
-export function Footer({ minimal = false }: { minimal?: boolean }) {
+export function Footer({ minimal = false, landing = false }: { minimal?: boolean; landing?: boolean }) {
   return (
     <footer className="hp-footer">
       <div className="hp-footer__row">
-        <Wordmark />
-        {!minimal && (
+        <Wordmark link={!landing} />
+        {(minimal || landing) && (
+          <div className="hp-footer__links">
+            <a href="/privacy">Privacy Policy</a>
+          </div>
+        )}
+        {!minimal && !landing && (
         <div className="hp-footer__links">
           <a href="/playbook">Playbook</a>
           <TypeformButton formId={site.applyFormId} href={site.applyHref}>
@@ -18,6 +23,7 @@ export function Footer({ minimal = false }: { minimal?: boolean }) {
             Instagram
           </a>
           <a href={site.smsHref}>Text {site.phoneDisplay}</a>
+          <a href="/privacy">Privacy Policy</a>
         </div>
         )}
       </div>

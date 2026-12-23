@@ -15,11 +15,24 @@ const navLinks = [
   ["/#faq", "FAQ"],
 ] as const;
 
-export function Wordmark() {
+export function Wordmark({ link = true }: { link?: boolean }) {
+  const logo = <img alt={site.brand} className="hp-logo" src="/logo.png" />;
+  if (!link) return <span className="hp-wordmark">{logo}</span>;
   return (
     <a aria-label={`${site.brand} home`} className="hp-wordmark" href="/">
-      <img alt={site.brand} className="hp-logo" src="/logo.png" />
+      {logo}
     </a>
+  );
+}
+
+/** Logo only header with no links, for ad landing pages. */
+export function LogoBar() {
+  return (
+    <header className="hp-nav hp-nav--plain">
+      <div className="hp-nav__bar">
+        <Wordmark link={false} />
+      </div>
+    </header>
   );
 }
 

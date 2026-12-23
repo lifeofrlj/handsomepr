@@ -2392,3 +2392,46 @@ mark.hl {
   padding: 0 1rem;
   text-align: center;
 }
+
+/* Privacy policy */
+.hp-legal {
+  width: min(100% - 2rem, 46rem);
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+  color: var(--hp-muted, #b4bacb);
+  line-height: 1.65;
+}
+
+.hp-legal h1 {
+  margin: 0;
+  color: var(--hp-ink);
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.03em;
+}
+
+.hp-legal__date {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.hp-legal h2 {
+  margin: 2.25rem 0 0.5rem;
+  color: var(--hp-ink);
+  font-size: 1.25rem;
+}
+
+.hp-legal ul {
+  padding-left: 1.2rem;
+}
+
+.hp-legal li {
+  margin: 0.4rem 0;
+}
+
+.hp-legal b {
+  color: var(--hp-ink);
+}
+
+.hp-legal a {
+  color: var(--hp-accent);
+}
