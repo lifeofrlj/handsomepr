@@ -6,7 +6,6 @@ import {
   Brotherhood,
   Closing,
   CnnFeature,
-  Method,
   Results,
   Testimonials,
   VslHero,
@@ -25,7 +24,6 @@ export default function VslPage() {
       <main>
         <VslHero />
         <Results />
-        <Method />
         <Brotherhood />
         <Testimonials />
         <CnnFeature />
